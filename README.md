@@ -2,7 +2,7 @@
 
 # Epstein Estate Documents: Investigation Tools
 
-**A curated registry of open-source tools for analyzing public records released by the U.S. House Oversight Committee**
+**A curated registry of open source tools for analyzing public records released by the U.S. House Oversight Committee**
 
 [Active Projects](https://github.com/EF20K/Projects) • [Dataset](https://huggingface.co/datasets/tensonaut/EPSTEIN_FILES_20K) • [Report Misuse](https://github.com/EF20K/Safety/issues/)
 
@@ -57,22 +57,22 @@ New to the dataset? Begin here:
 
 | Tool | Description |
 |------|-------------|
-| [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | Browser based search with advanced filtering |
-| [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Talk to documents ChatGPT style |
-| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | Algorithmic relevance scoring  |
-| [Offline Analysis Platform](https://epsteingate.org/) | Fully offline operation with entity extraction, categorization, and investigative scoring |
+| [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | Search and filter documents locally in your browser. No data leaves your computer. |
+| [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Ask questions about the documents in plain English. AI responses require verification against sources. |
+| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI-scored prioritization of investigative leads (0-100 scale). Helps identify high value documents. |
+| [Offline Analysis Platform](https://epsteingate.org/) | Complete analysis suite with lead scoring, entity tracking, and relationship mapping. Works entirely offline. |
 
 ### Data Visualization
 
 | Tool | Description |
 |------|-------------|
-| [Visual Analysis Tools](https://svetimfm.github.io/epstein-files-visualizations/) | Interactive relationship mapping and pattern identification |
+| [Visual Analysis Tools](https://svetimfm.github.io/epstein-files-visualizations/) | See connections between people, organizations, and locations as interactive charts. Helps spot patterns across documents. |
 
 ### Derived Datasets
 
 | Dataset | Description |
 |---------|-------------|
-| [Epstein Email Threads](https://github.com/notesbymuneeb/epstein-emails) | Structured extraction of 5,082 email threads (16,447 messages) with parsed metadata including senders, recipients, timestamps, and subjects. LLM based processing. [Hugging Face](https://huggingface.co/datasets/notesbymuneeb/epstein-emails) |
+| [Epstein Email Threads](https://github.com/notesbymuneeb/epstein-emails) | Organized email conversations (5,082 threads, 16,447 messages) with searchable sender/recipient data and timestamps. Makes it easier to track who contacted whom and when. [View on Hugging Face](https://huggingface.co/datasets/notesbymuneeb/epstein-emails) |
 
 ---
 
