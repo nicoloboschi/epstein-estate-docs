@@ -57,10 +57,10 @@ New to the dataset? Begin here:
 
 | Tool | Description |
 |------|-------------|
-| [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | Search and filter documents locally in your browser. No data leaves your computer. |
-| [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Ask questions about the documents in plain English. AI responses require verification against sources. |
-| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI-scored prioritization of investigative leads (0-100 scale). Helps identify high value documents. |
-| [Offline Analysis Platform](https://epsteingate.org/) | Complete analysis suite with lead scoring, entity tracking, and relationship mapping. Works entirely offline. |
+| [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | AI extracted relationship network visualized as an interactive graph. Shows connections between people, organizations, and events with timeline and content filtering. |
+| [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Ask questions about the documents in plain English. |
+| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI-scored prioritization of investigative leads (0-100 scale). Helps identify high value documents. Run locally on your own hardware. |
+| [Ranked Document Viewer](https://epsteingate.org/) | All documents with AI importance scores. Filter by lead type, people mentioned, agencies, and full text search. Shows reasoning for each score. |
 
 ### Data Visualization
 
