@@ -2,7 +2,7 @@
 
 # Epstein Estate Documents: Investigation Tools
 
-**A curated registry of open source tools for analyzing public records released by the U.S. House Oversight Committee**
+**A curated registry of open-source tools for analyzing public records released by the U.S. House Oversight Committee**
 
 [Active Projects](https://github.com/EF20K/Projects) • [Dataset](https://huggingface.co/datasets/tensonaut/EPSTEIN_FILES_20K) • [Report Misuse](https://github.com/EF20K/Safety/issues/)
 
@@ -12,10 +12,10 @@
 
 ## About This Project
 
-On November 12, 2025, the U.S. House Oversight Committee released over 20,000 pages of documents from the Epstein estate. This repository catalogs community developed tools designed to support transparent, responsible analysis of these public records specificaly using the tensonaut/EPSTEIN_FILES_20K data hosted on Hugging Face
+On November 12, 2025, the U.S. House Oversight Committee released over 20,000 pages of documents from the Epstein estate. This repository catalogs community-developed tools designed to support transparent, responsible analysis of these public records, specifically using the [tensonaut/EPSTEIN_FILES_20K](https://huggingface.co/datasets/tensonaut/EPSTEIN_FILES_20K) dataset hosted on Hugging Face.
 
 > **These documents involve real crimes and real victims.**  
-> All work must respect victim privacy and dignity. This is not a typical data science project. Approach with appropriate gravity.
+> All work must respect victim privacy and dignity. This is not a typical data science project—approach with appropriate gravity.
 
 ---
 
@@ -37,7 +37,7 @@ These tools are designed to support:
 AI-powered tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact:
 
 1. **Verify** against original source documents
-2. **Cross check** using multiple analysis methods
+2. **Cross-check** using multiple analysis methods
 3. **Corroborate** through independent sources
 4. **Report errors** immediately via the [Safety Repository](https://github.com/EF20K/Safety/issues/)
 
@@ -47,7 +47,7 @@ AI-powered tools can hallucinate facts, omit critical context, or misinterpret d
 
 New to the dataset? Begin here:
 
-📓 **[Getting_Started_w_Dataset.ipynb](Getting_Started_w_Dataset.ipynb)** 
+📓 **[Getting_Started_w_Dataset.ipynb](Getting_Started_w_Dataset.ipynb)**
 
 ---
 
@@ -67,6 +67,12 @@ New to the dataset? Begin here:
 | Tool | Description |
 |------|-------------|
 | [Visual Analysis Tools](https://svetimfm.github.io/epstein-files-visualizations/) | Interactive relationship mapping and pattern identification. Client-side processing only. |
+
+### Derived Datasets
+
+| Dataset | Description |
+|---------|-------------|
+| [Epstein Email Threads](https://github.com/notesbymuneeb/epstein-emails) | Structured extraction of 5,082 email threads (16,447 messages) with parsed metadata including senders, recipients, timestamps, and subjects. LLM-based processing. [Hugging Face](https://huggingface.co/datasets/notesbymuneeb/epstein-emails) |
 
 ---
 
