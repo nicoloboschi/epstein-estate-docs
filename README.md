@@ -37,8 +37,7 @@ These tools are designed to support
 AI tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact
 
 1. **Verify** against original source documents
-2. **Cross check** using multiple analysis methods
-3. **Corroborate** through independent sources
+2. **Cross check** using multiple analysis methods and **Corroborate** through source files
 4. **Report errors** immediately via the [Safety Repository](https://github.com/EF20K/Safety/issues/)
 
 ---
