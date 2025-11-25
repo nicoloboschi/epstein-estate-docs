@@ -12,16 +12,16 @@
 
 ## About This Project
 
-On November 12, 2025, the U.S. House Oversight Committee released over 20,000 pages of documents from the Epstein estate. This repository catalogs community-developed tools designed to support transparent, responsible analysis of these public records, specifically using the [tensonaut/EPSTEIN_FILES_20K](https://huggingface.co/datasets/tensonaut/EPSTEIN_FILES_20K) dataset hosted on Hugging Face.
+On November 12, 2025, the U.S. House Oversight Committee released over 20,000 pages of documents from the Epstein estate. This repository catalogs community developed tools designed to support transparent, responsible analysis of these public records [tensonaut/EPSTEIN_FILES_20K](https://huggingface.co/datasets/tensonaut/EPSTEIN_FILES_20K) dataset.
 
 > **These documents involve real crimes and real victims.**  
-> All work must respect victim privacy and dignity. This is not a typical data science project—approach with appropriate gravity.
+> All work must respect victim privacy and dignity. Approach with appropriate gravity.
 
 ---
 
 ## Intended Use
 
-These tools are designed to support:
+These tools are designed to support
 
 - Professional journalists conducting investigations
 - Legal researchers analyzing evidence
@@ -34,7 +34,7 @@ These tools are designed to support:
 
 > ⚠️ **Mandatory for all users**
 
-AI tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact:
+AI tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact
 
 1. **Verify** against original source documents
 2. **Cross check** using multiple analysis methods
@@ -45,7 +45,7 @@ AI tools can hallucinate facts, omit critical context, or misinterpret documents
 
 ## Getting Started
 
-New to the dataset? Begin here:
+New to the dataset? Start here-
 
 📓 **[Dataset_Introduction.ipynb](Dataset_Introduction.ipynb)**
 
@@ -81,15 +81,13 @@ New to the dataset? Begin here:
 ### Submit a Project
 
 1. **Fork** this repository
-2. **Add your project** with:
+2. **Add your project** with
    - Name and description
    - How it supports open investigation
    - Link to public repository
-   - Clear disclosure of AI limitations and verification requirements
-3. **Submit a pull request** including a brief statement confirming you will:
-   - Respect all redactions
-   - Adhere to journalistic ethics standards
-   - Report findings responsibly
+   - Disclosure of AI limitations
+3. **Submit a pull request** including a brief statement confirming you will
+   - Respect all redactions, adhere to journalistic ethics standards and report findings responsibly
 
 ### Report an Issue
 
