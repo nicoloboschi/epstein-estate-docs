@@ -45,7 +45,7 @@ AI tools can hallucinate facts, omit critical context, or misinterpret documents
 
 ## Getting Started
 
-New to the dataset? Start here-
+New to the dataset? Start here
 
 📓 **[Dataset_Introduction.ipynb](Dataset_Introduction.ipynb)**
 
