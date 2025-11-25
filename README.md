@@ -34,10 +34,10 @@ These tools are designed to support:
 
 > ⚠️ **Mandatory for all users**
 
-AI-powered tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact:
+AI tools can hallucinate facts, omit critical context, or misinterpret documents. Before treating any finding as fact:
 
 1. **Verify** against original source documents
-2. **Cross-check** using multiple analysis methods
+2. **Cross check** using multiple analysis methods
 3. **Corroborate** through independent sources
 4. **Report errors** immediately via the [Safety Repository](https://github.com/EF20K/Safety/issues/)
 
@@ -59,7 +59,7 @@ New to the dataset? Begin here:
 |------|-------------|
 | [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | AI extracted relationship network visualized as interactive graph. Displays connections between people, organizations, and events with timeline and content filtering. |
 | [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Conversational query system for document search. Responses require verification against source materials. |
-| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI-scored prioritization system for investigative leads (0-100 scale). Identifies high priority documents for review. |
+| [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI scored prioritization system for investigative leads (0 to 100 scale). Identifies high priority documents for review. |
 | [Ranked Document Viewer](https://epsteingate.org/) | Complete corpus with AI generated importance scores. Filterable by lead type, individuals mentioned, agencies, and full text search. |
 
 ### Data Visualization
