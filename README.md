@@ -57,7 +57,7 @@ New to the dataset? Start here-
 
 | Tool | Description |
 |------|-------------|
-| [Document Explorer](https://github.com/maxandrews/Epstein-doc-explorer) | AI extracted relationship network visualized as interactive graph. Displays connections between people, organizations, and events with timeline and content filtering. |
+| [Document Explorer](https://epstein-doc-explorer-1.onrender.com) | AI extracted relationship network visualized as interactive graph. Displays connections between people, organizations, and events with timeline and content filtering. |
 | [Natural Language Query Interface](https://agents.vectorize.io/agents/7d84aa5d-84ab-4991-b268-0b379983f57a/chat) | Conversational query system for document search. Responses require verification against source materials. |
 | [Document Ranking System](https://github.com/latent-variable/epstein-ranker) | AI scored prioritization system for investigative leads (0 to 100 scale). Identifies high priority documents for review. |
 | [Ranked Document Viewer](https://epsteingate.org/) | Complete corpus with AI generated importance scores. Filterable by lead type, individuals mentioned, agencies, and full text search. |
