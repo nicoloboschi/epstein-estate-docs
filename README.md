@@ -47,7 +47,7 @@ AI-powered tools can hallucinate facts, omit critical context, or misinterpret d
 
 New to the dataset? Begin here:
 
-📓 **[Getting_Started_w_Dataset.ipynb](Getting_Started_w_Dataset.ipynb)**
+📓 **[Dataset_Introduction.ipynb](Dataset_Introduction.ipynb)**
 
 ---
 
